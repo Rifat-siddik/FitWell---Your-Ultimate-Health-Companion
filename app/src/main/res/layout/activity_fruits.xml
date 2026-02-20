@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Fruits">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Fruits"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+            //------------------------------------------------------
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:weightSum="30"
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/fruits_pineapple"
+                        android:background="#E9F4EA"
+                        />
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/fruits_watermelon"
+                        android:background="#FFF7D1"
+                        />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/fruits_grapes"
+                        android:background="#E7FBE6"
+                        />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            //---------------------------------------------------------
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A fruit is the ripened ovary of a flower that contains seeds and helps disperse them."
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Popular fruits such as Banana, Apple, Strawberry, Avocado, Pineapple, Watermelon, Mango, Orange, Berry, Blueberry, Cherry, Lemon, Apricot, Figs, Plum, Papaya, and Grapefruit."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_banana"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Bananas"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Widely consumed due to their natural sweetness, portability, and nutritional value.\n
+•	Rich in potassium and a great energy source.\n
+•	Grown in tropical regions, bananas have no specific season.\n
+•	Season: Available year-round.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_apple"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Apples"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Loved for their crisp texture and variety of flavors (sweet, tart, etc.).\n
+•	A good source of fiber and vitamin C.\n
+•	Some varieties are stored and available year-round.\n
+•	Season: Late summer to fall (August–November).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_orange"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Oranges"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Popular for their refreshing taste and vitamin C content.\n
+•	Commonly eaten fresh or as juice.\n
+•	Different citrus varieties extend their availability.\n
+•	Season: Winter to early spring (December–April).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_grapes"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Grapes"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Versatile fruit used in wine-making, as table grapes, or dried into raisins.\n
+•	Packed with antioxidants like resveratrol.\n
+•	Available through imports during other months.\n
+•	Season: Late summer to early fall (August–October).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_strawberry"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Strawberries"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Known for their sweetness and vibrant red color.\n
+•	Rich in vitamin C and antioxidants.\n
+•	Available year-round in warmer climates or via imports.\n
+•	Season: Spring to early summer (April–June).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_mango"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Mangoes"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="
+ •	Celebrated as the king of fruits, in many regions for their tropical sweetness.\n
+•	High in vitamin A and fiber.\n
+•	Varies based on the region; tropical varieties are more extended.\n
+•	Season: Spring to summer (March–July).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_watermelon"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Watermelon"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	A refreshing summer fruit due to its high water content.\n
+•	Rich in lycopene and hydration benefits.\n
+•	Peak availability during the hottest months.\n
+•	Season: Summer (May–September).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_pineapple"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Pineapples"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Loved for their unique blend of sweetness and tanginess.\n
+•	Good source of vitamin C and bromelain, an enzyme aiding digestion.\n
+•	Grown in tropical climates with consistent production.\n
+•	Season: Available year-round.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/fruits_pomegranate"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Pomegranates"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Known for their juicy seeds (arils) and health benefits.\n
+•	Packed with antioxidants and anti-inflammatory properties.\n
+•	Often associated with cooler months.\n
+•	Season: Fall to winter (September–January).
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Avocados"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Technically a fruit, prized for their creamy texture and healthy fats.\n
+•	A rich source of monounsaturated fats, potassium, and vitamins.\n
+•	Hass avocados are most popular and widely available.\n
+•	Season: Year-round (depending on the variety).
+"
+                android:textColor="#000000"
+                />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

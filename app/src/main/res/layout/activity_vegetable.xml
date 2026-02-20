@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Vegetable">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Vegetable"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:weightSum="30"
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/veg_broccoli"
+                        android:background="#E9F4EA"
+                        />
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/veg_onion"
+                        android:background="#FFF7D1"
+                        />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/vegetable_set"
+                        android:background="#E7FBE6"
+                        />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            //---------------------------------------------------------
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A vegetable is an edible part of a plant that humans or other animals eat."
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Popular vegetables such as Tomato, Potato, Carrot, Spinach, Broccoli, Cauliflower, Cucumber, Onion, Garlic, Bell Pepper"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_potato"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Potatoes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Potatoes are a versatile and nutritious vegetable commonly used in various cuisines."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Energy Source: High in complex carbohydrates, providing sustained energy.\n
+•	Rich in Potassium: Helps regulate blood pressure.\n
+•	Fiber Content: Supports digestive health.\n
+•	Vitamin C: Boosts immunity and skin health.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Potato Dishes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="French Fries, Mashed Potatoes, Baked Potatoes, Hash Browns, Potato Salad, Roasted Potatoes, Potato Soup, Gnocchi, Shepherd’s Pie, Aloo Curry."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_tomato"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Tomatoes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Tomatoes are vibrant, juicy fruits often used as vegetables in culinary dishes. They are nutrient-dense and offer numerous health benefits."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Rich in Antioxidants: Contains lycopene, which reduces the risk of heart disease and certain cancers.\n
+•	Supports Heart Health: Potassium helps regulate blood pressure.\n
+•	Boosts Immunity: High Vitamin C content strengthens the immune system.\n
+•	Good for Skin: Lycopene and Vitamin C improve skin health and protect against UV damage.\n
+•	Aids Digestion: Fiber supports digestive health and prevents constipation.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular tomato Dishes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Tomato Soup, Bruschetta, Caprese Salad, Tomato Sauce, Pizza Margherita, Tomato Basil Pasta, Stuffed Tomatoes, Tomato Curry, Shakshuka, Salsa, Gazpacho, Tomato Tart, Tomato Risotto, Baked Tomatoes."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_carrot"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Carrots  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Carrots are a versatile and nutrient-rich vegetable that is widely consumed around the world."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Supports Eye Health: High beta-carotene content supports vision, particularly night vision.\n
+•	Boosts Immunity: Rich in antioxidants and Vitamin C, carrots strengthen the immune system.\n
+•	Promotes Skin Health: Vitamin A contributes to glowing skin and may help with acne.\n
+•	Aids Digestion: The fiber in carrots supports gut health and regular bowel movements.\n
+•	Heart Health: Potassium helps manage blood pressure, and antioxidants reduce inflammation.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Carrots Dishes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Carrot Soup, Carrot Cake, Glazed Carrots, Carrot Halwa, Carrot Stir-fry, Carrot and Raisin Salad, Borscht, Pickled Carrots, Carrot Rice Pilaf, Roasted Carrots"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_onion"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Onions "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Onions are a staple ingredient in many cuisines around the world,known for their distinctive flavor and versatility in cooking."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Anti-inflammatory: The compounds in onions may reduce inflammation and support immune health.\n
+•	Improve Bone Health: Rich in compounds that may support bone density and strength.\n
+•	Boost Heart Health: Onions contain sulfur compounds that may help lower bad cholesterol (LDL) and reduce the risk of heart disease.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Onions Dishes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="French Onion Soup, Onion Rings, Caramelized Onions, Onion Bhaji, Pickled Onions, Onion Jam, Onion Tart, Onion Gravy, Onion Frittata, Stuffed Onions."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_broccoli"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Broccoli  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Broccoli is a highly nutritious vegetable that belongs to the cabbage family. Easy to grow and packed with nutrients, broccoli is a cool-season crop that can thrive in a variety of soil types."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Rich in Fiber: Helps promote digestion and may reduce the risk of gastrointestinal diseases.\n
+•	Anti-inflammatory: Contains compounds that reduce inflammation and support immune health.\n
+•	Cancer-Fighting Properties: Broccoli contains sulforaphane, a compound linked to cancer prevention.\n
+•	Supports Detoxification: Helps the body eliminate toxins.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Broccoli Dishes "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Broccoli Soup, Roasted Broccoli, Broccoli Salad, Broccoli Stir-Fry, Broccoli Casserole, Broccoli and Cheese, Broccoli Quiche, Broccoli Pesto, Creamed Broccoli, Broccoli Frittata."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_capsicum"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Bell peppers"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Bell peppers are colorful, sweet vegetables that come in a variety of colors, including red, yellow, orange, and green."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Boosts Immune System: High Vitamin C content helps strengthen the immune system.\n
+•	Promotes Eye Health: The carotenoids in bell peppers protect the eyes from damage.\n
+•	Supports Skin Health: Antioxidants and Vitamin C help in the formation of collagen and protect against aging.\n
+•	Reduces Inflammation: The phytonutrients in bell peppers have anti-inflammatory effects.
+"
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Bell peppers Dishes"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Stuffed Bell Peppers, Bell Pepper Stir-Fry, Grilled Bell Peppers, Bell Pepper Salad, Fajitas, Bell Pepper Soup, Roasted Bell Peppers, Bell Pepper Quiche, Bell Pepper Omelette, Bell Pepper Tacos."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_cabbage"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Cabbage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="A cruciferous vegetable that is a good source of vitamin C and fiber. Cabbage also contains glucosinolates, which may help lower the risk of chronic disease."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Supports Digestive Health: The fiber content in cabbage helps with digestion and promotes gut health.\n
+•	Anti-inflammatory: The antioxidants and glucosinolates in cabbage may help reduce inflammation and support overall health.\n
+•	Boosts Immune Function: Vitamin C and other antioxidants strengthen the immune system.\n
+•	Heart Health: High in fiber and low in fat, cabbage may help lower cholesterol levels and reduce heart disease risk.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Cabbage Dishes"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Coleslaw, Stuffed Cabbage Rolls, Cabbage Soup, Braised Cabbage, Kimchi, Stir-Fried Cabbage, Cabbage Salad, Cabbage Fritters, Cabbage Stir-Fry, Cabbage Stew"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/veg_cauliflower"
+                android:padding="15dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Cauliflower "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="A kid-friendly vegetable with a mild flavor and neutral color. Cauliflower can be added to many dishes without significantly changing the flavor, and it's a good source of fiber and vitamin C."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Supports Digestion: High fiber content promotes healthy digestion and regular bowel movements.\n
+•	Anti-inflammatory: Antioxidants and phytonutrients in cauliflower help reduce inflammation in the body.\n
+•	Boosts Immune Health: Vitamin C and other nutrients strengthen the immune system.\n
+•	Promotes Heart Health: Fiber and antioxidants may help lower cholesterol and reduce the risk of heart disease.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Popular Cauliflower Dishes"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Cauliflower Rice, Roasted Cauliflower, Cauliflower Soup, Cauliflower Pizza Crust, Buffalo Cauliflower, Cauliflower Gratin, Cauliflower Tacos, Cauliflower Stir-Fry, Cauliflower Fritters"
+                android:textColor="#000000"
+                />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

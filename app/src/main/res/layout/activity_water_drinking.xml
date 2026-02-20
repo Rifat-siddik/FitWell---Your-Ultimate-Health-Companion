@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Water_drinking">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Water Drinking"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:weightSum="30"
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/man_drinking"
+                        android:background="#E9F4EA"
+                        />
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/waterbottole"
+                        android:background="#FFF7D1"
+                        />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/usewater"
+                        android:background="#E7FBE6"
+                        />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            //---------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="150dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="25dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                //android:background="#15696F"
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Water"
+                    android:textColor="#15696F"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+            </androidx.cardview.widget.CardView>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                android:text="Water is essential for life on Earth and is a vital resource for all living beings."
+                android:textStyle="bold"
+                android:padding="10dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:padding="10dp"
+                android:text="Water is a fundamental element for life, and is necessary for the survival of all plants and animals. It's also a key part of the human body, making up about 60% of a person's weight.\n\nThe National Academies of Sciences, Engineering, and Medicine recommends that men consume 15.5 cups (3.7 liters) of fluids per day, and women consume 11.5 cups (2.7 liters). However, the amount of water you need depends on many factors, including: "
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:text="Activity level, Ambient temperature, Age, Health conditions, Medications, Size, and Weather."
+                android:textStyle="bold"
+                android:padding="10dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                android:text="Let’s find your age with dink water"
+                android:padding="10dp"
+                />
+            //--------------------------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Infants 0–6 months: 0.7 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </androidx.cardview.widget.CardView>
+            //--------------------------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Children 4–8 years: 1.7 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </androidx.cardview.widget.CardView>
+            //--------------------------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Infants 0–6 months: 0.7 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+            </androidx.cardview.widget.CardView>
+            //------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Children 9–13 years: Boys: 2.4 liters, Girls: 2.1 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+            //--------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Adolescents 14–18 years: Boys: 3.3 liters, Girls: 2.2 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+            //--------------------------------------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Adults 19–70 years: Men: 3.7 liters, Women: 2.7 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+            //--------------------------------------------------------------------------------------------------
+            <androidx.cardview.widget.CardView
+                android:layout_width="350dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                app:cardCornerRadius="10dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginLeft="60dp"
+                android:layout_marginRight="60dp"
+                app:cardElevation="3dp"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#FFF7D1"
+                    android:gravity="center"
+                    android:text="Pregnant mothers: 3 liters"
+                    android:textColor="#15696F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </androidx.cardview.widget.CardView>
+            //---------------------------------------------------------------------------
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Other sources of water include: "
+                android:padding="10dp"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fresh fruits, Starchy vegetables, Non-starchy vegetables, Lean meat, Fresh cheese, and Poultry."
+                android:padding="10dp"
+                android:textColor="@color/black"
+                android:textStyle="normal"
+                android:textSize="16sp"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Water is important for many reasons, including: "
+                android:padding="10dp"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                /><TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" o	Flushing out toxins from the body\n
+o	Promoting healthy skin\n
+o	Preventing constipation\n
+o	Supporting cardiovascular health\n
+o	Improving kidney function\n
+o	Maintaining mental and emotional well-being\n
+o	Improving athletic performance\n
+o	Helping your body stay at a normal temperature\n
+o	Cushioning your joints
+"
+            android:padding="10dp"
+            android:textColor="@color/black"
+            android:textStyle="normal"
+            android:textSize="16sp"
+            />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

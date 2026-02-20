@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FitWell</string>
+    <string name="Drawer_closed">closed_drawer</string>
+    <string name="Drawer_open">open_drawer</string>
+    <string name="select">Gender</string>
+</resources>

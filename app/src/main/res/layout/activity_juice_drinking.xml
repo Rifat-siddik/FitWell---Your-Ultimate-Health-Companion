@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Juice_drinking">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Juice"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:weightSum="30"
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="#E9F4EA"
+                        android:src="@drawable/dec_smoothiesjuices" />
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/juices"
+                        android:background="#FFF7D1"
+                        />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/dec_grapejuice"
+                        android:background="#E7FBE6"
+
+                        />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+            //---------------------------------------------------------
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Juice is a drink made by extracting the liquid content from fruits, vegetables, or other plant materials."
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:text="Some popular fruit juices include: Apple juice, Orange Juice, Strawberry Juice, Banana Juice, Pomegranate Juice, Grape Juice, Avocado Juice, Blueberry Juice, Pineapple juice, Watermelon juice."
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_applejuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Apple juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:text="Apple juice is a beverage made by extracting the juice from apples. It is one of the most popular fruit juices worldwide due to its sweet, refreshing taste and nutritional benefits."
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:textColor="#15696F"
+                android:text="Nutritional Benefits"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Vitamins: High in vitamin C and small amounts of other vitamins like A and B.\n
+•	Minerals: Contains potassium and other trace minerals.\n
+•	Antioxidants: Provides polyphenols, which may have health benefits like reducing inflammation.
+"
+                android:textColor="#000000"
+                />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_orangejuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Orange juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Orange juice is a popular beverage made from the juice of fresh oranges. Known for its bright, tangy-sweet flavor, it's a staple in many diets and often enjoyed at breakfast."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Rich in Vitamin C: Boosts the immune system and promotes healthy skin.\n
+•	Potassium: Supports heart health and muscle function.\n
+•	Folate: Essential for DNA repair and cell growth.\n
+•	Antioxidants: Contains flavonoids that reduce inflammation and oxidative stress.
+"
+                android:textColor="#000000"
+                />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_strawberryjuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Strawberry juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Strawberry juice is a delicious and refreshing drink made by extracting the juice from fresh strawberries. Known for its vibrant color and sweet-tart flavor, it's a favorite among fruit juice enthusiasts."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Vitamin C: Supports the immune system and skin health.\n
+•	Manganese: Important for bone health and metabolism.\n
+•	Antioxidants: Contains polyphenols and anthocyanins, which combat oxidative stress.\n
+•	Folate: Supports cell growth and repair.\n
+•	Low in Calories: A cup (240 ml) contains about 50–60 calories (unsweetened).
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_smoothiesjuices"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Banana juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Banana juice is a creamy, naturally sweet beverage made by blending bananas with water, milk, or other liquids. While bananas don’t produce liquid like citrus fruits, their smooth texture makes them perfect for creating a thick, satisfying drink."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Potassium: Supports heart health and muscle function.\n
+•	Vitamin B6: Aids in energy metabolism and brain health.\n
+•	Fiber: Promotes healthy digestion (if not strained).\n
+•	Vitamin C: Provides antioxidant benefits.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_pomegranatejuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Pomegranate juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Pomegranate juice is a rich, flavorful, and nutrient-packed beverage made from the seeds of the pomegranate fruit"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Antioxidants: Contains polyphenols like punicalagins and anthocyanins, which fight oxidative stress.\n
+•	Vitamin C: Boosts immunity and skin health.\n
+•	Potassium: Supports heart health and muscle function.\n
+•	Vitamin K: Essential for blood clotting and bone health.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_grapejuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Grape juice "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Grape juice is a sweet and flavorful beverage made by extracting the juice from grapes. It is enjoyed worldwide for its refreshing taste and health benefits, often serving as the base for other beverages like wine and cocktails."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Antioxidants: Contains resveratrol, flavonoids, and polyphenols, which protect cells from damage.\n
+•	Vitamin C: Supports immunity and skin health.\n
+•	Potassium: Helps regulate blood pressure and heart health.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_avocadojuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Avocado juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Avocado juice is a creamy, nutrient-packed drink made by blending ripe avocados with milk, water, or other liquids. It’s a popular beverage in various parts of the world, particularly in tropical regions, and is known for its smooth texture and rich flavor."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Healthy Fats: Rich in monounsaturated fats, good for heart health.\n
+•	Vitamins: High in vitamins E, K, C, B5, and B6.\n
+•	Potassium: More potassium than bananas, supporting heart and muscle function.\n
+•	Fiber: Supports digestion and helps maintain fullness.\n
+•	Antioxidants: Contains lutein and zeaxanthin, beneficial for eye health.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_pineapplejuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Pineapple juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Pineapple juice is a sweet, tangy drink made by extracting juice from fresh pineapples. It's packed with nutrients and offers a tropical flavor."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Vitamin C: Boosts immunity and skin health.\n
+•	Bromelain: Aids digestion and reduces inflammation.\n
+•	Manganese: Supports bone health.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_watermelonjuice"
+                android:padding="10dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Watermelon juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Watermelon juice is a refreshing, hydrating drink made by blending or juicing fresh watermelon. Known for its sweet, mild flavor and high water content, it’s a perfect choice for hot days and post-workout hydration"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Water Content: ~92%, excellent for hydration.\n
+•	Vitamins: High in vitamins A and C.\n
+•	Lycopene: A powerful antioxidant that supports heart health.\n
+•	Potassium: Helps regulate blood pressure.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/dec_blueberryjuice"
+                android:padding="15dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Blueberry juice"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Blueberry juice is a vibrant, nutrient-rich beverage made from fresh or frozen blueberries. Known for its tangy-sweet flavor and impressive antioxidant content, it's a great addition to a healthy diet."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Nutritional Benefits"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Antioxidants: Rich in anthocyanins, which combat oxidative stress.\n
+•	Vitamin C: Supports immune health and collagen production.\n
+•	Vitamin K: Essential for bone health and blood clotting.\n
+•	Manganese: Supports metabolism and bone development.
+"
+                android:textColor="#000000"
+                />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

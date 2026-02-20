@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Meat">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Meat"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            tools:ignore="ExtraText">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:orientation="horizontal"
+                android:weightSum="30"
+                >
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/meatt"
+                        android:background="#E9F4EA"
+                        />
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/barbecue"
+                        android:background="#FFF7D1"
+                        />
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="10"
+                    app:cardCornerRadius="10dp"
+                    android:layout_margin="10dp"
+                    app:cardElevation="10dp"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/meat_peace"
+                        android:background="#E7FBE6"
+                        />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+//--------------------------------------------------------------------------------------------------
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Meat is the flesh of animals, including birds, that is eaten as food. It is a complete protein that contains all the amino acids the human body needs."
+                android:textStyle="bold"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:textColor="#15696F"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Popular meat such as Beef, Pork, Lamb, Chicken, Duck, Goat, Venison, Turkey, Rabbit and so on."
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_beef"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Beef  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Beef is a versatile and nutrient-rich type of meat that is consumed worldwide in various forms. It comes from cattle and is classified into different cuts, each with its unique texture, flavor, and use in cooking."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	High in Protein: Supports muscle repair, growth, and overall body maintenance.\n
+•	Rich in Iron: Prevents iron-deficiency anemia.\n
+•	Good Source of B Vitamins: Promotes energy metabolism and brain health.\n
+•	Contains Creatine: Beneficial for energy production during high-intensity workouts.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw beef at 0–4°C (32–39°F) and consume within 2-3 days.\n
+•	Freezing: Can be stored in a freezer at -18°C (0°F) for up to 6-12 months.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_pork"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Pork  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Pork is a widely consumed meat that comes from pigs and is known for its versatility in cooking. It can be prepared in various styles, from roasting and grilling to frying and slow-cooking."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Rich in Protein: Supports muscle building and repair.\n
+•	High in B Vitamins: Especially thiamine, which helps convert food into energy.\n
+•	Good Source of Selenium: Important for thyroid function and antioxidant defenses.\n
+•	Contains Healthy Fats: Pork can include beneficial monounsaturated fats.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw pork at 0–4°C (32–39°F) and use within 3-5 days.\n
+•	Freezing: Can be kept frozen at -18°C (0°F) for up to 6 months.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_lamb"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Lamb  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Lamb is a flavorful and nutrient-rich red meat derived from young sheep. It's a popular choice in many cuisines around the world and is prized for its tenderness and distinctive taste."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	High-Quality Protein: Provides essential amino acids for muscle growth and repair.\n
+•	Rich in Iron: Particularly heme iron, which is more easily absorbed by the body than plant-based iron.\n
+•	Packed with Zinc: Supports immune health, wound healing, and metabolism.\n
+•	Source of Healthy Fats: Contains conjugated linoleic acid (CLA), which may have health benefits.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw lamb at 0–4°C (32–39°F) and consume within 3-5 days.\n
+•	Freezing: Can be frozen at -18°C (0°F) for up to 6-9 months.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_chicken"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Chicken"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Chicken is one of the most popular and versatile protein sources worldwide. It is lean, affordable, and adaptable to various cooking styles, making it a staple in many diets."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	High in Lean Protein: Promotes muscle growth, repair, and maintenance.\n
+•	Low in Fat: Especially when skinless, making it suitable for heart-healthy diets.\n
+•	Rich in Essential Nutrients: Provides B vitamins, particularly niacin and B6, important for energy metabolism and nerve function.\n
+•	Supports Weight Management: Its high protein and low-calorie content can aid in satiety and weight control.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw chicken at 0–4°C (32–39°F) and consume within 1-2 days.\n
+•	Freezing: Can be frozen at -18°C (0°F) for up to 9-12 months.\n
+•	Leftovers: Refrigerate cooked chicken promptly and consume within 3-4 days.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_duck"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Duck"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Duck is a flavorful and nutrient-dense poultry meat, distinct from chicken or turkey in its rich taste and higher fat content. It is a popular choice in many cuisines, particularly in French, Chinese, and Southeast Asian dishes. "
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Rich in Protein: Supports muscle growth and repair.\n
+•	Good Source of Iron: Helps prevent iron-deficiency anemia, particularly beneficial for those with higher iron needs.\n
+•	Contains Healthy Fats: Duck fat is high in monounsaturated fats, which may support heart health when consumed in moderation.\n
+•	Packed with B Vitamins: Especially niacin and B6, which aid in energy metabolism and brain function.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw duck at 0–4°C (32–39°F) and consume within 1-2 days.\n
+•	Freezing: Can be frozen at -18°C (0°F) for up to 6 months.\n
+•	Leftovers: Refrigerate cooked duck promptly and consume within 3-4 days.
+"
+                android:textColor="#000000"
+                />
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_goat"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Goat meat"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Goat meat, is a lean and nutritious red meat consumed worldwide. Known for its slightly gamey flavor, it is a staple in African, Indian, Middle Eastern, and Caribbean cuisines."
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Low in Fat: Contains less fat than other red meats like beef or lamb, making it heart-friendly.\n
+•	Rich in Protein: Aids in muscle repair and overall body maintenance.\n
+•	High in Iron: Supports red blood cell production and prevents iron-deficiency anemia.\n
+•	Good Source of Zinc: Important for immunity and metabolic processes.\n
+•	Low in Cholesterol: Healthier for those monitoring cholesterol levels compared to other red meats.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw goat meat at 0–4°C (32–39°F) and use within 2-3 days.\n
+•	Freezing: Can be frozen at -18°C (0°F) for up to 6-9 months.\n
+•	Leftovers: Refrigerate cooked goat meat promptly and consume within 3-4 days.
+"
+                android:textColor="#000000"
+                />
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/circle_transparent"
+                android:src="@drawable/meat_turkey"
+                android:padding="13dp"
+                android:layout_gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Turkey  "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                android:gravity="center"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text="Turkey is a lean and protein-rich poultry meat, commonly consumed during festive occasions but also enjoyed year-round as a versatile and healthy option. Its mild flavor makes it suitable for various cooking styles, and it comes in several cuts to suit different dietary preferences."
+                android:textColor="#000000"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Health Benefits "
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	High in Lean Protein: Supports muscle growth, repair, and satiety.\n
+•	Low in Fat: Particularly the breast meat, making it heart-friendly.\n
+•	Rich in B Vitamins: Especially B6 and niacin, which are essential for energy and brain health.\n
+•	Good Source of Minerals: Provides selenium for antioxidant defense and iron for red blood cell production.\n
+•	Weight-Friendly: Its low-calorie and high-protein profile makes turkey an excellent choice for weight management.
+"
+                android:textColor="#000000"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:text="Storage"
+                android:textColor="#15696F"
+                android:textStyle="bold"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textSize="16sp"
+                android:text=" •	Refrigeration: Store raw turkey at 0–4°C (32–39°F) and consume within 1-2 days.\n
+•	Freezing: Can be frozen at -18°C (0°F) for up to 6 months (whole turkey) or 3-4 months (cuts).\n
+•	Leftovers: Refrigerate cooked turkey promptly and consume within 3-4 days.
+"
+                android:textColor="#000000"
+                />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

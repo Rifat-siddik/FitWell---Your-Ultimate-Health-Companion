@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#75000000"
+    android:padding="10dp"
+    tools:context=".Privacy_policy">
+
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/privacy"
+        android:layout_gravity="center"
+        android:background="#ffffff"
+
+/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/white"
+        android:text="Privacy Policy"
+        android:gravity="center"
+        android:layout_margin="10dp"
+        />
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="normal"
+        android:textColor="@color/white"
+        android:textSize="18dp"
+        android:text="•	No Personal Information Collected: This app does not collect or store any personal information such as your name, phone number, email or address.\n\n
+•	Data Usage: The app only calculates BMI, BMR, Ideal Body Weight, Daily Water Intake , Daily protein intake , Daily calorie intake using data you manually input. This data is not stored or shared. Also, you will know about nutritional and health benefits of water drinking, Fruits Juice, Fruits, Vegetable, Meat and Fish.\n\n
+•	 Advertisements: The app displays banner ads and Interstitial ads from Google AdMOb. These ads may collect anonymous data to improve ads performance. No personally identifiable information is collected through these ads.\n\n
+•	No Third-Party Data Sharing:  We do not share any data with third parties.\n\n
+•	Contract Us: if you have any question or concerns regarding this privacy policy, please contact us at- siddiktech5@gmail.com
+"
+        />
+
+</LinearLayout>

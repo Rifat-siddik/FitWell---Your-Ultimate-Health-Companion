@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".bmi_calculation">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tool_bar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#15696F"
+        app:title="Body Mass Index"
+        app:titleTextColor="@color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/ideal_weight_gradient"
+        android:padding="5dp"
+        tools:ignore="ExtraText">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:layout_margin="10dp"
+        android:elevation="10dp"
+        android:gravity="center"
+        >
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="BMI Calculator"
+            android:textSize="30sp"
+            android:textColor="#15696F"
+            android:textStyle="bold"
+            android:gravity="center|left"
+            />
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/bmi_icon"
+            android:layout_margin="5dp"
+            />
+
+    </LinearLayout>
+    //----------------------------------------------------------------------------------------------
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_margin="10dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="10dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="#ffffff"
+            >
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Your Height (Feet &amp; Inch)"
+                android:textStyle="bold"
+                android:textColor="#15696F"
+                android:textSize="18sp"
+                android:gravity="center|left"
+                android:elevation="10dp"
+                android:layout_margin="3dp"
+                />
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                >
+                <EditText
+                    android:id="@+id/edid1"
+                    android:textColor="#15696F"
+                    android:layout_width="145dp"
+                    android:layout_height="50dp"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:layout_margin="5dp"
+                    android:textSize="16sp"
+                    android:maxLength="3"
+                    android:hint="Feet" />
+
+                <EditText
+                    android:id="@+id/edid2"
+                    android:textColor="#15696F"
+                    android:inputType="number"
+                    android:layout_width="145dp"
+                    android:layout_height="50dp"
+                    android:gravity="center"
+                    android:hint="Inch"
+                    android:maxLength="3"
+                    android:textSize="16sp"
+                    android:layout_margin="5dp"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    //----------------------------------------------------------------------------------------------
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        app:cardCornerRadius="10dp"
+        android:layout_margin="10dp"
+        app:cardElevation="10dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@color/white"
+            >
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Your Weight (Kg)"
+                android:textStyle="bold"
+                android:textColor="#15696F"
+                android:textSize="18sp"
+                android:gravity="center|left"
+                android:elevation="10dp"
+                android:layout_margin="3dp"
+                />
+            <EditText
+                android:id="@+id/edid3"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:inputType="number"
+                android:textColor="#15696F"
+                android:gravity="center"
+                android:hint="Kg"
+                android:layout_margin="5dp"
+                android:textSize="16sp"
+                android:maxLength="3"
+                />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    //--------------------------------------------------------------------------------------------------
+
+    <androidx.cardview.widget.CardView
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:id="@+id/calculate"
+        android:layout_width="190dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="10dp"
+        android:layout_margin="5dp"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="Calculate"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textColor="@color/white"
+            android:background="#15696F"
+            />
+
+    </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</LinearLayout>
