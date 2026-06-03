@@ -9,7 +9,7 @@ FitWell is a comprehensive Android application built with **Java** to help users
   <img src="screenshots/Screenshot 2025-01-23 005607.png" width="250">
 </p>
 
-## ✨ Features
+## Features
 - **Health Calculators:** BMI, BMR, and Ideal Body Weight.
 - **Intake Trackers:** Track Daily Water, Protein, Fat, and Calorie intake.
 - **Nutrition Guide:** Detailed info on Fruits, Vegetables, Meat, and more.
@@ -21,7 +21,7 @@ FitWell is a comprehensive Android application built with **Java** to help users
 
 ---
 
-## 🚀 Journey & Project Evolution (2023 - Present)
+## Journey & Project Evolution (2023 - Present)
 
 This project has been a significant milestone in my Android development journey since **2023** when i was 2nd year student. It reflects my long-term commitment to building high-quality, functional applications.
 
@@ -38,7 +38,7 @@ In 2024, I took the challenge of publishing **FitWell** on the **Google Play Sto
 
 ---
 
-## 🚀 How to Run this Project
+## How to Run this Project
 1. Clone the repository or Download the ZIP.
 2. Open the project in **Android Studio**.
 3. Build and Run on an emulator or physical device.
